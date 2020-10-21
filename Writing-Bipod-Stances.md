@@ -9,7 +9,7 @@ You can use the following code template in your `Weapon` element:
 	</bipod>
 </stance>
 ```
-Fill in `"x y z"`, and `"x y z w"`. (Here rotation is represented by a quaternion.)
+Fill in `"x y z"` and `"x y z w"`. (Here rotation is represented by a quaternion.)
 
 Example:
 ```xml
