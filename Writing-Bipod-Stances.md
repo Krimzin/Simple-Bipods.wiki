@@ -1,5 +1,3 @@
-# Writing Bipod Stances
-
 If you're a custom weapon developer, and you want to make your bipod-equipped weapons work with Simple Bipods, you'll need to include tweak data for bipod stances.
 
 ## In BeardLib
