@@ -28,7 +28,7 @@ You can hook `PlayerTweakData:_init_new_stances()` and use the following code te
 self.stances.weapon_id.bipod.shoulders.translation = Vector3(x, y, z)
 self.stances.weapon_id.bipod.shoulders.rotation = Rotation(yaw, pitch, roll)
 ```
-Fill in `weapon_id`, `x`, `y`, `z`, `yaw`, `pitch`, and `roll`.
+Fill in `weapon_id`, `x`, `y`, `z`, `yaw`, `pitch` and `roll`.
 
 Example:
 ```lua
